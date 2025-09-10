@@ -13,3 +13,5 @@ user.name=TanishkaParekh
 user.email=parekhtanishka@gmail.com
 safe.directory=E:/Synapse/TanishkaParekh_Synapse_ML_Tasks
 
+yo wassup wassup you hatwieeee
+
